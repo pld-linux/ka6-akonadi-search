@@ -3,7 +3,7 @@
 # Conditional build:
 %bcond_with	tests		# test suite
 
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 # packages version, not cmake config version (which is 6.2.2)
 %define		ka_ver		%{version}
 %define		kf_ver		6.29.0
@@ -12,14 +12,14 @@
 Summary:	Akonadi Search
 Summary(pl.UTF-8):	Komponent wyszukiwania dla Akonadi
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	03bb60b458020130243decdb97233b4b
+# Source0-md5:	7095ab89f17a22f1341afc27797f3960
 Source1:	%{kaname}-vendor-crates-%{version}.tar.xz
-# Source1-md5:	3321e93c7c338eb87e6bef00d691a2f2
+# Source1-md5:	e94e310bfcde37bfc96ccb2add57f869
 URL:		https://kde.org/
 BuildRequires:	Qt6Core-devel >= %{qt_ver}
 BuildRequires:	Qt6Test-devel >= %{qt_ver}
@@ -137,13 +137,13 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{_bindir}/akonadi_html_to_text
 %attr(755,root,root) %{_bindir}/akonadi_indexing_agent
 %{_libdir}/libKPim6AkonadiSearchCore.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiSearchCore.so.6
+%ghost %{_libdir}/libKPim6AkonadiSearchCore.so.6.9
 %{_libdir}/libKPim6AkonadiSearchDebug.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiSearchDebug.so.6
+%ghost %{_libdir}/libKPim6AkonadiSearchDebug.so.6.9
 %{_libdir}/libKPim6AkonadiSearchPIM.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiSearchPIM.so.6
+%ghost %{_libdir}/libKPim6AkonadiSearchPIM.so.6.9
 %{_libdir}/libKPim6AkonadiSearchXapian.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiSearchXapian.so.6
+%ghost %{_libdir}/libKPim6AkonadiSearchXapian.so.6.9
 %{_libdir}/qt6/plugins/kf6/krunner/kcms/kcm_krunner_pimcontacts.so
 %{_libdir}/qt6/plugins/kf6/krunner/krunner_pimcontacts.so
 %{_libdir}/qt6/plugins/pim6/akonadi/akonadi_search_plugin.so
